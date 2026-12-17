@@ -65,7 +65,7 @@
 <img width="753" height="1038" alt="messageImage_1797518130535" src="https://github.com/user-attachments/assets/6e0399c7-e78e-4e8c-b230-e225f306d144" />
 
 
-- 2. วิเคราะห์หาความสัมพันธ์ตัวแปร
+- 2. วิเคราะห์หาความสัมพันธ์ตัวแปร โดยการจับคู่ข้อมูล และใช้ Excel สูตร `=CORREL()` ในการหาค่า Correlation (r)
   
 | Data | ค่า Correlation (r) | ความหมายในบริบทของงาน |
 | :--- | :---: | :--- |
