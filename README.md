@@ -61,8 +61,8 @@
 
 - **Heart Rate** มีค่า **Kurtosis** (`2.286454667`) และ **Skewness** (`1.224823547`) สูงโดดเด่นที่สุดในตาราง แสดงว่าข้อมูลกระจายตัวแบบเบ้ขวาและมียอดแหลมกว่าการแจกแจงปกติ โดยข้อมูลส่วนใหญ่กระจุกตัวอยู่ช่วง `65–75` bpm (`Mean = 70.17`, `Median = 70`, `Mode = 68`) แต่มีบางส่วนสูงถึง `86` bpm ซึ่งสอดคล้องกับค่า Outlier ที่พบในกราฟ ทั้งนี้การแสดงกราฟเป็นเพียงการแสดงการกระจายตัวของข้อมูล Heart rate เท่านั้นไม่ได้นำมาใช้เป็นตัวแปรหลักในการวิเคราะห์ต่อ
 
-  <img width="799" height="463" alt="messageImage_1797518124859" src="https://github.com/user-attachments/assets/9ded97fb-31c7-428c-bddc-e28f88b75ddf" />
-<img width="753" height="1038" alt="messageImage_1797518130535" src="https://github.com/user-attachments/assets/6e0399c7-e78e-4e8c-b230-e225f306d144" />
+<img width="400" height="232" alt="messageImage_1797518124859" src="https://github.com/user-attachments/assets/9ded97fb-31c7-428c-bddc-e28f88b75ddf" />
+<img width="377" height="519" alt="messageImage_1797518130535" src="https://github.com/user-attachments/assets/6e0399c7-e78e-4e8c-b230-e225f306d144" />
 
 
 - 2. วิเคราะห์หาความสัมพันธ์ตัวแปร โดยการจับคู่ข้อมูล และใช้ Excel สูตร `=CORREL()` ในการหาค่า Correlation (r)
